@@ -7,24 +7,28 @@
   "splitAfter": 3,
   "images": [
     {
-      "src": "/images/editorial-01.jpg",
-      "alt": "A figure in white at the end of a red-lit corridor lined with candles"
+      "src": "/images/editorial-07.jpg",
+      "alt": "An editorial photograph of a young woman, with a flowers seemingly growing out of her."
     },
     {
       "src": "/images/editorial-02.jpg",
       "alt": "A woman in a kitchen holding a cup, steam rising through a beam of light"
     },
     {
+      "src": "/images/editorial-01.jpg",
+      "alt": "A figure in white at the end of a red-lit corridor lined with candles"
+    },
+    {
       "src": "/images/editorial-03.jpg",
       "alt": "A woman in a white dress arching back beneath an arched window"
     },
     {
-      "src": "/images/editorial-04.jpg",
-      "alt": "Close-up of a woman lighting a cigarette, the flame glowing in the dark"
-    },
-    {
       "src": "/images/editorial-05.jpg",
       "alt": "A woman smoking at a kitchen table late at night"
+    },
+    {
+      "src": "/images/editorial-04.jpg",
+      "alt": "Close-up of a woman lighting a cigarette, the flame glowing in the dark"
     },
     {
       "src": "/images/editorial-06.jpg",
