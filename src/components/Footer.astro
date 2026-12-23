@@ -16,6 +16,7 @@ const year = new Date().getFullYear();
       {p.social.map((s) => <a href={s.href} rel="me noopener">{s.label}</a>)}
     </div>
     <div class="f-row">
+      {side === 'vz' && <a href="/en/services" data-href-en="/en/services" data-href-cs="/sluzby" data-en="Commercial work" data-cs="Komerční fotografie">Commercial work</a>}
       <a id="cc-privfoot" href="/privacy" data-en="Privacy" data-cs="Soukromí">Privacy</a>
       {side === 'mr' && <a href="/terms" data-en="Terms of sale" data-cs="Obchodní podmínky">Terms of sale</a>}
       <a id="cc-settings" href="#cookies" data-en="Cookie settings" data-cs="Nastavení cookies">Cookie settings</a>

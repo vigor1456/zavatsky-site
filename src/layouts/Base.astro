@@ -68,6 +68,9 @@ const ld = { '@context': 'https://schema.org', '@graph': [...personGraph(), ...g
     document.querySelectorAll('[data-alt-cs]').forEach(function(el){
       el.alt=el.getAttribute(lang==='en'?'data-alt-en':'data-alt-cs');
     });
+    document.querySelectorAll('[data-href-cs]').forEach(function(el){
+      el.setAttribute('href',el.getAttribute(lang==='en'?'data-href-en':'data-href-cs'));
+    });
     if(btn) btn.innerHTML = lang==='en' ? '<b>EN</b> / CS' : 'EN / <b>CS</b>';
     document.dispatchEvent(new Event('langchange'));
   }
