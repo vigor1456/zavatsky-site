@@ -1,5 +1,5 @@
 ---
-import { VZ, MR, COMPANY } from '../lib/site.js';
+import { VZ, MR, COMPANY, STUDIO } from '../lib/site.js';
 const { side = 'vz', id } = Astro.props;
 const p = side === 'mr' ? MR : VZ;
 const year = new Date().getFullYear();
@@ -22,6 +22,9 @@ const year = new Date().getFullYear();
       <a id="cc-settings" href="#cookies" data-en="Cookie settings" data-cs="Nastavení cookies">Cookie settings</a>
     </div>
     <p class="f-legal">© {year} {p.name}. <span data-en="All rights reserved. The photographs and texts on this site may not be used for AI training or text and data mining." data-cs="Všechna práva vyhrazena. Fotografie a texty na tomto webu nesmí být použity k trénování AI ani k vytěžování textů a dat.">All rights reserved. The photographs and texts on this site may not be used for AI training or text and data mining.</span></p>
-    <p class="f-legal">{side === 'mr' ? <span data-en={'Operated by ' + COMPANY} data-cs={'Provozuje ' + COMPANY}>Operated by {COMPANY}</span> : COMPANY}</p>
+    <div class="f-legal f-base">
+      <p>{side === 'mr' ? <span data-en={'Operated by ' + COMPANY} data-cs={'Provozuje ' + COMPANY}>Operated by {COMPANY}</span> : COMPANY}</p>
+      <p><span data-en="Website designed by" data-cs="Design webu:">Website designed by</span> <a href={STUDIO.en} data-href-en={STUDIO.en} data-href-cs={STUDIO.cs}>{STUDIO.name}</a></p>
+    </div>
   </div>
 </footer>

@@ -29,6 +29,9 @@ export const MR = {
 
 export const COMPANY = 'Third Place Labs s.r.o., IČO 24501212, Školská 660/3, Nové Město, Praha';
 
+// Design credit shown in both footers. The studio's site has its own Czech and English versions.
+export const STUDIO = { name: 'Third Place Labs', cs: 'https://thirdplacelabs.cz/', en: 'https://thirdplacelabs.cz/en/' };
+
 // Full URL for a site path. Paths are URL-encoded (spaces, Czech letters in CMS file names),
 // without double-encoding paths that already are.
 const encPath = (p) => { try { return encodeURI(decodeURI(p)); } catch { return encodeURI(p); } };

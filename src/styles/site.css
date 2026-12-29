@@ -242,7 +242,8 @@ body.v-lock { overflow: hidden; }
 .f-col .f-name { color: var(--paper); }
 .f-row { display: flex; flex-wrap: wrap; gap: 6px 22px; align-content: flex-start; }
 .f-legal { flex-basis: 100%; font-size: 12.5px; color: #8a8a87; }
-.f-legal a { color: inherit; }
+.f-legal a { color: inherit; text-decoration: underline; text-decoration-color: #4a4a4a; text-underline-offset: 3px; }
+.f-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 40px; }
 
 /* ---------- cookie banner ---------- */
 #cc-banner {

@@ -5,7 +5,7 @@ import '@fontsource-variable/schibsted-grotesk';
 import '../styles/commercial.css';
 import Consent from '../components/Consent.astro';
 import Viewer from '../components/Viewer.astro';
-import { SITE, abs, VZ } from '../lib/site.js';
+import { SITE, abs, VZ, STUDIO } from '../lib/site.js';
 import { UI, BUSINESS_ID, svcPath, listPrice, cz } from '../lib/c-i18n.js';
 import { getCollection } from 'astro:content';
 
@@ -98,7 +98,8 @@ const nav = [
     <span>Vadim Zavatsky, {lang === 'cs' ? 'Praha' : 'Prague'}. <a href={`mailto:${VZ.email}`}>{VZ.email}</a>, <a href={`tel:${VZ.tel}`}>{VZ.phone}</a></span>
     <span>{t.company}. {lang === 'cs' ? 'Neplátce DPH.' : 'Not a VAT payer.'}</span>
     <span><a id="cc-privfoot" href="/privacy">{t.privacyFooter}</a>, <a id="cc-settings" href="#cookies">{t.cookie}</a></span>
-    <span style="flex-basis: 100%">© {new Date().getFullYear()} Vadim Zavatsky. {lang === 'cs' ? 'Všechna práva vyhrazena. Fotografie a texty na tomto webu nesmí být použity k trénování AI ani k vytěžování textů a dat.' : 'All rights reserved. The photographs and texts on this site may not be used for AI training or text and data mining.'}</span>
+    <span class="cf-legal">© {new Date().getFullYear()} Vadim Zavatsky. {lang === 'cs' ? 'Všechna práva vyhrazena. Fotografie a texty na tomto webu nesmí být použity k trénování AI ani k vytěžování textů a dat.' : 'All rights reserved. The photographs and texts on this site may not be used for AI training or text and data mining.'}</span>
+    <span>{lang === 'cs' ? 'Design webu:' : 'Website designed by'} <a href={STUDIO[lang]}>{STUDIO.name}</a></span>
   </div>
 </footer>
 {viewer && <Viewer labels={t.viewer} />}
